@@ -1,1 +1,1 @@
-find . -type f -name '*.sh' | tr -d ".sh" | cat -e
+find . -type f -name '*.sh' | tr -d ".sh" | sort -r
