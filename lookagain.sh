@@ -1,2 +1,2 @@
 
-find . -type f -name '*.sh' | cut -d "." -f1 | cut -d "/" -f2
+find . -type f -name "*.sh" | sed 's#.*/##' | sed 's/\.sh$//'| sort -r
