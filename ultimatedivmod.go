@@ -1,7 +1,6 @@
 package piscine
-
-func UltimateDivMod(a *int, b *int) {
- 	 y = *a
+func UltimateDivMod(y *int ,a *int, b *int) {
+ 	*y = *a
  	*a = *a / *b
- 	*b = y % *b
+ 	*b = *y % *b
 }
