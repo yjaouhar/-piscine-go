@@ -1,10 +1,13 @@
 package piscine
 
-func ConcatParams(args []string) string {
-	var s string
-	for i,v:=range (args) {
+func Compare(a, b string) int {
 
-      s=v[i]
-    }
-	return s
+if a==b {
+  return 0
+} else if a<b {
+  return -1
+} else {
+  return 1
+}
+  
 }
