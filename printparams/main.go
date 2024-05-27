@@ -1,5 +1,3 @@
-package main
-
 import (
 	"os"
 
@@ -9,8 +7,9 @@ import (
 func main() {
 	sl := os.Args
 
-	for _, v := range sl {
-		for _, r := range v {
+	for i := 1; i < len(sl); i++ {
+		arg := sl[i]
+		for _, r := range arg {
 			z01.PrintRune(r)
 		}
 		z01.PrintRune('\n')
