@@ -14,7 +14,7 @@ func printStr(s string) {
 }
 
 func isEven(nbr int) bool {
-	if sl(nbr) == 1 {
+	if (nbr) == 1 {
 		return true
 	} else {
 		return false
@@ -23,7 +23,7 @@ func isEven(nbr int) bool {
 
 func main() {
 	sl := os.Args[1:]
-	if !isEven(len(sl)) {
+	if isEven(len(sl)) {
 		printStr("I have an even number of arguments")
 	} else {
 		printStr("I have an odd number of arguments")
