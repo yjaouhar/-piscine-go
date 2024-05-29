@@ -14,6 +14,7 @@ func trans(n int) {
 	if n >= 10 {
 		trans(n / 10)
 	}
+	
 	z01.PrintRune(rune(n%10 + '0'))
 }
 
