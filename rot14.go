@@ -1,12 +1,17 @@
 package piscine
 
-import "os"
+func Rot14(s string) string {
+	sl := []rune(s)
+	var str string
 
-func Abort(a, b, c, d, e int) int {
-	var s int
-	 var d int
-	v:=len(os.Args)
-	s = a + b + c + d + e
-	d = s / v
-	return d
+	for _, v := range sl {
+		if (v >= 'a' && v < 'm') || (v >= 'A' && v < 'M') {
+			str += string(v + 14)
+		} else if (v >= 'm' && v <= 'z') || (v >= 'M' && v <= 'Z') {
+			str += string(v - 12)
+		} else {
+			str += string(v)
+		}
+	}
+	return str
 }
