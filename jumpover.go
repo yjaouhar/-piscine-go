@@ -1,23 +1,15 @@
 package piscine
 
-import (
-	"github.com/01-edu/z01"
-)
-
 func JumpOver(str string) string {
-	var result string
-	for i := 2; i < len(str); i += 3 {
-		result += string(str[i])
-	}
-
-	if len(result) == 0 {
-		z01.PrintRune('\n')
-	} else {
-		for _, char := range result {
-			z01.PrintRune(char)
-		}
-		z01.PrintRune('\n')
-	}
-
-	return result
+    sl := []rune(str)
+    var stok []rune
+    if len(sl) == 0 || len(sl) < 3 {
+        return "\n"
+    }
+    for i := 2; i < len(sl); i++ {
+        stok = append(stok, sl[i])
+        i += 2
+    }
+    stok = append(stok, '\n')
+    return string(stok)
 }
