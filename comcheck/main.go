@@ -10,6 +10,7 @@ func main() {
 	for _, v := range sl {
 		if v == "01" || v == "galaxy" || v == "galaxy 01" {
 			fmt.Println("Alert!!!")
+			break
 		}
 	}
 }
