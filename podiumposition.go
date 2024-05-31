@@ -1,9 +1,9 @@
 package piscine
 
 func PodiumPosition(podium [][]string) [][]string {
-	sl := make([][]string, len(podium))
-	for i := len(podium) - 1; i >= 0; i-- {
-		sl[len(podium)-1-i] = podium[i]
+	sl := len(podium)
+	for i := 0; i < sl/2; i++ {
+		podium[i], podium[sl-1-i] = podium[sl-1-i], podium[i]
 	}
-	return sl
+	return podium
 }
