@@ -8,11 +8,11 @@ func FindNextPrime(nb int) int {
 		return nb
 	}
 	if nb%2 == 0 || nb%3 == 0 {
-		return nb + 1
+		return nb ++
 	}
 	for i := 5; i*i <= nb; i++ {
 		if nb%i == 0 {
-			return nb + 1
+			return nb ++
 		}
 	}
 	return nb
