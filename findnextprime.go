@@ -12,7 +12,7 @@ func FindNextPrime(nb int) int {
 	}
 	for i := 5; i*i <= nb; i++ {
 		if nb%i == 0 {
-			nb++
+			nb += 2
 		}
 	}
 	return nb
