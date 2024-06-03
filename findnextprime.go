@@ -5,14 +5,14 @@ func FindNextPrime(nb int) int {
 		return 2
 	}
 	if nb == 3 {
-		return nb
+		return 3
 	}
 	if nb%2 == 0 || nb%3 == 0 {
-		return nb ++
+		nb++
 	}
 	for i := 5; i*i <= nb; i++ {
 		if nb%i == 0 {
-			return nb ++
+			nb++
 		}
 	}
 	return nb
