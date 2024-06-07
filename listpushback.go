@@ -4,7 +4,6 @@ type NodeL struct {
 	Data interface{}
 	Next *NodeL
 }
-
 type List struct {
 	Head *NodeL
 	Tail *NodeL
@@ -12,7 +11,6 @@ type List struct {
 
 func ListPushBack(l *List, data interface{}) {
 	newnode := &NodeL{Data: data, Next: nil}
-
 	if l.Head == nil {
 		l.Head = newnode
 		l.Tail = newnode
