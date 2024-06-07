@@ -8,8 +8,10 @@ func SplitWhiteSpaces(s string) []string {
 		if !(v == ' ' || v == '\n' || v == '\t') {
 			t += string(v)
 		} else {
-			sl = append(sl, t)
-			t = ""
+			if t != "" {
+				sl = append(sl, t)
+				t = ""
+			}
 		}
 
 		if i == len(s)-1 && t != "" {
